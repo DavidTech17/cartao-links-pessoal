@@ -1,0 +1,32 @@
+body {
+	background-color: #090a0f;
+	color: #ffffff;
+	font-family: 'segoe-UI', sons-serif
+}
+
+.cartao-link {
+	backgrond-color: #131520;
+	border: 1px solid #1f2335;
+	width: 100%;
+	max-width: 350ppx;
+}
+
+.borda-avatar{
+	border: 3px solid #00ff87;
+}
+
+.text-cyan {
+	color: #00ff87;
+	font-widght: 500;
+}
+
+.btn-custom {
+	backgroud-color: tranarent;
+	color: #ffffff;
+	border
+	padding
+	font-weight
+	border-redtus
+	text-decoratin
+	transition
+}
